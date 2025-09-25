@@ -1,0 +1,15 @@
+meta {
+  name: Delete Workout
+  type: http
+  seq: 6
+}
+
+delete {
+  url: http://localhost:8080/api/workouts/2
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,23 @@
+meta {
+  name: Create User
+  type: http
+  seq: 3
+}
+
+post {
+  url: http://localhost:8080/api/users
+  body:
+      type: json
+      content: |
+        {
+          "username": "adrian",
+          "email": "adrian@example.com",
+          "role": "USER"
+        }
+  auth: none
+}
+
+settings {
+  encodeUrl: true
+}
+

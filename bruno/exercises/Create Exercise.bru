@@ -1,0 +1,24 @@
+meta {
+  name: Create Exercise
+  type: http
+  seq: 2
+}
+
+post {
+  url: http://localhost:8080/api/exercises/workout/1
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "name": "Bench Press",
+    "sets": 3,
+    "reps": 6,
+    "weight": 90.0
+  }
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,15 @@
+meta {
+  name: Get Workouts By User
+  type: http
+  seq: 3
+}
+
+get {
+  url: http://localhost:8080/api/workouts/user/1
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}
